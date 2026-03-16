@@ -1,0 +1,154 @@
+{
+  "projectType": "saas",
+  "projectName": "Lidraughts",
+  "projectDescription": "Lidraughts is a free, open-source draughts server supporting 10x10 and 8x8 board variants with live games, tournaments, puzzles, analysis, studies, and community features.",
+  "theme": "almond",
+  "primaryColor": "#7c7c7c",
+  "lightColor": "#101010",
+  "darkColor": "#c4c4c4",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "getting-started/quickstart",
+              "getting-started/self-hosting"
+            ]
+          },
+          {
+            "group": "Playing Draughts",
+            "pages": [
+              "features/games",
+              "features/variants",
+              "features/puzzles",
+              "features/analysis",
+              "features/studies"
+            ]
+          },
+          {
+            "group": "Competitions",
+            "pages": [
+              "features/tournaments",
+              "features/swiss",
+              "features/simuls"
+            ]
+          },
+          {
+            "group": "Community",
+            "pages": [
+              "features/teams",
+              "features/forum",
+              "features/streamers"
+            ]
+          },
+          {
+            "group": "Account",
+            "pages": [
+              "account/profile",
+              "account/preferences",
+              "account/oauth"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Overview",
+            "pages": [
+              "api/introduction",
+              "api/authentication"
+            ]
+          },
+          {
+            "group": "Users",
+            "pages": [
+              "api/users/get-user",
+              "api/users/activity",
+              "api/users/following-followers"
+            ]
+          },
+          {
+            "group": "Games",
+            "pages": [
+              "api/games/get-game",
+              "api/games/export-by-user",
+              "api/games/export-by-ids"
+            ]
+          },
+          {
+            "group": "Tournaments",
+            "pages": [
+              "api/tournaments/list",
+              "api/tournaments/get",
+              "api/tournaments/create"
+            ]
+          },
+          {
+            "group": "Challenges",
+            "pages": [
+              "api/challenges/create",
+              "api/challenges/accept-decline"
+            ]
+          },
+          {
+            "group": "Bot API",
+            "pages": [
+              "api/bot/overview",
+              "api/bot/game-stream",
+              "api/bot/make-move"
+            ]
+          },
+          {
+            "group": "Account",
+            "pages": [
+              "api/account/get",
+              "api/account/playing"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Live draughts games with 10x10 and 8x8 board support",
+    "Multiple draughts variants: Frisian, Antidraughts, Frysk!, Breakthrough, Russian, Brazilian",
+    "Tactics puzzles with variant-specific training",
+    "Tournaments (Swiss and Arena formats), simultaneous exhibitions",
+    "Position analysis with Scan 3.1 engine integration",
+    "Shared studies and collaborative analysis",
+    "Teams, forums, messaging, and community features",
+    "OAuth 2.0 API for third-party integrations and bots",
+    "Patron (supporter) plan with Stripe and PayPal",
+    "27-language internationalization via Crowdin",
+    "Broadcast/relay for live tournament coverage",
+    "Free, ad-free, open-source under AGPL-3.0"
+  ],
+  "publicApiSurface": [
+    "GET /api/user/:name",
+    "GET /api/user/:name/activity",
+    "GET /api/game/:id",
+    "GET /api/games/user/:username",
+    "POST /api/games/export/_ids",
+    "GET /api/tournament",
+    "GET /api/tournament/:id",
+    "POST /api/tournament",
+    "POST /api/challenge/:user",
+    "POST /api/challenge/:id/accept",
+    "POST /api/challenge/:id/decline",
+    "GET /api/account",
+    "GET /api/account/playing",
+    "GET /api/bot/game/stream/:id",
+    "POST /api/bot/game/:id/move/:uci",
+    "GET /api/simul",
+    "GET /api/users/status",
+    "GET /api/users/titled",
+    "GET /api/stream/event",
+    "POST /api/stream/games-by-users"
+  ]
+}
